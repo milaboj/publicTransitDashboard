@@ -1,4 +1,7 @@
-# publicTransitDashboard
+# Public Transit Dashboard
+
+## URL
+https://milaboj.github.io/publicTransitDashboard/index.html
 
 Seattle Public Transit Accessibility Smart Dashboard:
 
